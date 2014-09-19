@@ -1,5 +1,7 @@
 Welcome to the SpeedTest wiki!
 
+![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/logo_64.png)
+
 Speed Test app. To start working immediately with speed test, just click "Start Test" and in few seconds you'll get your internet speed results.
 
 * (1) Best server location, sampling testing and feedback the ping response time
@@ -10,6 +12,8 @@ Speed Test app. To start working immediately with speed test, just click "Start 
 * (6) Support for testing control
 * (7) Support OS X 10.6-10.10 system
 
+***
+
 **What's new?**
 =========================== _**version 4.14.09815**_
 * 1.The new UI design【※※※】
@@ -17,3 +21,6 @@ Speed Test app. To start working immediately with speed test, just click "Start 
 * （1）Most users can not test speed 【※※※】
 * （2）Test speed is too slow (now added two detection server address) 【※※※】
 * （3）History too few, UI poor performance【※】
+
+![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/2014-09-16_213905.png)
+![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/2014-09-16_224322.png)
