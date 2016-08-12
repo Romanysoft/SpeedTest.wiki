@@ -8,7 +8,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 * [Bugs] Fixed some bugs.
 * [Upgrade] Speed test engine upgrade, faster!!
-* [Upgrade] show all servers data
+* [Upgrade] Show all servers data.
 
 ---
 
