@@ -19,6 +19,18 @@ Speed Test app. To start working immediately with speed test, just click "Start 
 ***
 
 **What's new?**
+=========================== _**[version 6.6](http://romanysoft.github.io/SpeedTest/versions.html#)**_
+* [Bugs] Fixed some bugs.【※※※】
+* [Upgrade] Speed test engine upgrade, faster!!【※※※】
+* [Upgrade] Show all servers data.【※※※】
+
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c1.jpg)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c2.jpg)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_1.png)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_2.png)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_3.png)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_4.png)](http://romanysoft.github.io/SpeedTest)
+
 =========================== _**version 4.14.09815**_
 * 1.The new UI design【※※※】
 * 2.Fixes the following issues:
