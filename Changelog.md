@@ -1,5 +1,11 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+---
+
+[SpeedTest 6.6.1](http://romanysoft.github.io/SpeedTest/versions.html#) - 2016-08-15
+
+* [Bugs] Fixed some bugs.
+* [Upgrade] engine upgrade.
 
 
 ---
