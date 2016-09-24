@@ -5,7 +5,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 [SpeedTest 6.6.6](http://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-25
 
-* [Bug] fix stuck exception.
+* [Bug] fixed stuck exception.
 * [improved] best server, using cache mechanism to facilitate frequent user testing.
 * [improved] download and upload speed test, test average process optimization.
 
