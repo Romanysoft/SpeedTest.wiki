@@ -3,6 +3,13 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ----
 
+[SpeedTest 6.6.7](http://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-25
+
+* [Bug] fixed some bugs.
+
+
+----
+
 [SpeedTest 6.6.6](http://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-25
 
 * [Bug] fixed stuck exception.
