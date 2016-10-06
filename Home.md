@@ -1,4 +1,4 @@
-Welcome to the SpeedTest wiki!
+Welcome to the Romanysoft Speed Test wiki!
 
 ![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/logo_64.png)
 
@@ -6,7 +6,7 @@ Welcome to the SpeedTest wiki!
 
 
 
-Speed Test app. To start working immediately with speed test, just click "Start Test" and in few seconds you'll get your internet speed results.
+_**Romanysoft Speed Test**_ app. To start working immediately with speed test, just click "Start" and in few seconds you'll get your internet speed results.
 
 * (1) Best server location, sampling testing and feedback the ping response time
 * (2) Sampling inspection network download bandwidth speed
@@ -14,29 +14,14 @@ Speed Test app. To start working immediately with speed test, just click "Start 
 * (4) Complete network detection results
 * (5) Convenient interface interaction
 * (6) Support for testing control
-* (7) Support OS X 10.6-10.10 system
+* (7) Support OS X 10.6-10.12 system
 
 ***
 
-**What's new?**
-=========================== _**[version 6.6](http://romanysoft.github.io/SpeedTest/versions.html#)**_
-* [Bugs] Fixed some bugs.【※※※】
-* [Upgrade] Speed test engine upgrade, faster!!【※※※】
-* [Upgrade] Show all servers data.【※※※】
+**[What's new?](https://romanysoft.github.io/SpeedTest/versions.html#)**
+
 
 [![](http://romanysoft.github.io/SpeedTest/images/screens/common/c1.jpg)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c2.jpg)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_1.png)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_2.png)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_3.png)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/win_4.png)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c6.jpg)](http://romanysoft.github.io/SpeedTest)
+[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c7.jpg)](http://romanysoft.github.io/SpeedTest)
 
-=========================== _**version 4.14.09815**_
-* 1.The new UI design【※※※】
-* 2.Fixes the following issues:
-* （1）Most users can not test speed 【※※※】
-* （2）Test speed is too slow (now added two detection server address) 【※※※】
-* （3）History too few, UI poor performance【※】
-
-![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/2014-09-16_213905.png)
-![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/2014-09-16_224322.png)
