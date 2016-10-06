@@ -1,4 +1,4 @@
-Welcome to the Romanysoft Speed Test wiki!
+Welcome to the _**Romanysoft Speed Test**_ wiki!
 
 ![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/logo_64.png)
 
@@ -21,7 +21,7 @@ _**Romanysoft Speed Test**_ app. To start working immediately with speed test, j
 **[What's new?](https://romanysoft.github.io/SpeedTest/versions.html#)**
 
 
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c1.jpg)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c6.jpg)](http://romanysoft.github.io/SpeedTest)
-[![](http://romanysoft.github.io/SpeedTest/images/screens/common/c7.jpg)](http://romanysoft.github.io/SpeedTest)
+[![](https://romanysoft.github.io/SpeedTest/images/screens/common/c1.jpg)](https://romanysoft.github.io/SpeedTest)
+[![](https://romanysoft.github.io/SpeedTest/images/screens/common/c6.jpg)](https://romanysoft.github.io/SpeedTest)
+[![](https://romanysoft.github.io/SpeedTest/images/screens/common/c7.jpg)](https://romanysoft.github.io/SpeedTest)
 
