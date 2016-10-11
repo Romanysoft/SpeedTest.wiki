@@ -1,23 +1,30 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+----
+
+[Romanysoft Speed19X  6.7.1](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-11
+
+* [New] Changed app name.
+* [Upgrade] Kernel upgrade.
+* [Bugs] Fixed some bugs.
 
 ----
 
-[Romanysoft Speed Test  6.7.0](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-06
+[Romanysoft Speed19X  6.7.0](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-06
 
 * [New] Changed app name.
 * [Upgrade] Kernel upgrade.
 
 ----
 
-[Romanysoft Speed Test  6.6.7](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-02
+[Romanysoft Speed19X  6.6.7](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-02
 
 * [Bug] fixed some bugs.
 
 
 ----
 
-[Romanysoft Speed Test  6.6.6](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-25
+[Romanysoft Speed19X  6.6.6](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-25
 
 * [Bug] fixed stuck exception.
 * [Improved] best server, using cache mechanism to facilitate frequent user testing.
@@ -27,7 +34,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.6.5](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-20
+[Romanysoft Speed19X  6.6.5](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-20
 
 * [Improvement] To preheat the optimal server testing, as far as possible exclude invalid server.
 * [Improved] Improved detection mechanisms is not responding, no response from the quick fix test.
@@ -37,7 +44,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.6.4](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-14
+[Romanysoft Speed19X  6.6.4](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-14
 
 * [Bug] Fixed communicates with the server to get the problem of inaccurate delay time.
 * [Bug] Fixed occurred in obtaining the parameters of cotton.
@@ -57,7 +64,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.6.3](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-06
+[Romanysoft Speed19X  6.6.3](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-06
 
 * [Bug] Fixed service engine running, intermittent disconnection with the communication interface display and prompt error
 * [Bug] Fixed service engine is started, launch the test ahead of time, information feedback error and not try to restart the engine.
@@ -70,7 +77,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.6.2](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-03
+[Romanysoft Speed19X  6.6.2](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-09-03
 
 * [Bug] Fixed can't stop test.
 * [Bug] Fixed data corruption problems caused by trigger multiple times to start the test.
@@ -80,7 +87,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.6.1](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-08-15
+[Romanysoft Speed19X  6.6.1](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-08-15
 
 * [Bugs] Fix some bugs.
 * [Upgrade] engine upgrade.
@@ -88,7 +95,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.6](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-08-12
+[Romanysoft Speed19X  6.6](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-08-12
 
 * [Bugs] Fixed some bugs.
 * [Upgrade] Speed test engine upgrade, faster!!
@@ -96,7 +103,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[Romanysoft Speed Test  6.5.1](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-04-08
+[Romanysoft Speed19X  6.5.1](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-04-08
 
 * [Upgrade]Apple developers signature update
 * [Upgrade]SpeedTest Engine Upgrade
