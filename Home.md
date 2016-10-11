@@ -1,4 +1,4 @@
-Welcome to the _**Romanysoft Speed Test**_ wiki!
+Welcome to the _**Romanysoft Speed19X**_ wiki!
 
 ![](https://github.com/Romanysoft/SpeedTest/blob/master/Images/logo_64.png)
 
@@ -6,7 +6,7 @@ Welcome to the _**Romanysoft Speed Test**_ wiki!
 
 
 
-_**Romanysoft Speed Test**_ app. To start working immediately with speed test, just click "Start" and in few seconds you'll get your internet speed results.
+_**Romanysoft Speed19X**_ app. To start working immediately with speed test, just click "Start" and in few seconds you'll get your internet speed results.
 
 * (1) Best server location, sampling testing and feedback the ping response time
 * (2) Sampling inspection network download bandwidth speed
