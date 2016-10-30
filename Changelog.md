@@ -2,6 +2,13 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ----
 
+[Romanysoft Speed19X  6.7.2](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-30
+
+* [Upgrade] Some core components upgrade
+
+
+----
+
 [Romanysoft Speed19X  6.7.1](https://romanysoft.github.io/SpeedTest/versions.html#) - 2016-10-11
 
 * [New] Changed app name.
