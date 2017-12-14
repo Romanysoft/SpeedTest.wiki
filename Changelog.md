@@ -2,6 +2,20 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ----
 
+[Romanysoft SpeedTest  7.0.0](https://aws.romanysoft.com/speedtest/#) - 2017-12-13
+[https://aws.romanysoft.com/download/speed-test/speedtest-v7.0.0-mac.dmg](https://aws.romanysoft.com/download/speed-test/speedtest-v7.0.0-mac.dmg)
+
+
+1. [Important upgrade] Made big changes to upload and download speed test based on the optimal server, and upgraded test methods.
+2. [Important upgrade] Upgraded API and core engine.
+3. [Important upgrade] Introduced the new SDK mechanism.
+4. [UI] Upgraded most of the core components.
+5. [UI] Linked FEEDBACK to official site.
+6. [UI] Undeleted useless Review button.
+7. [Important upgrade] Optimized loading speed for all servers.
+
+----
+
 [Romanysoft Speed19X  6.7.3](https://romanysoft.github.io/SpeedTest/versions.html#) - 2017-01-19
 
 * [Upgrade] Kernel upgrade.
